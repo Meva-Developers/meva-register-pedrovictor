@@ -12,7 +12,7 @@ public class Controller {
 
 	@PostMapping("/teste")
 	private void teste() throws Exception {
-		log.info("Ola");
+		log.info("Ola mundo");
 
 	}
 
